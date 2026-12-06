@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة pyserini لـ APL.
 
-مكتبة pyserini — مكتبة pyserini للغة APL.
+مكتبة pyserini — مكتبة pyserini للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية pyserini، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -78,12 +78,12 @@ PYSERINI_CONSTS = {
     "بيسيريني_يفال_يفالوات_قا_وفيرلاب_ريتريفال_سيمبل_توكينيزير_NON_WS": "pyserini.eval.evaluate_qa_overlap_retrieval.SimpleTokenizer.NON_WS",
 }
 
-IMPORT_MODULES = ['pyserini', 'pyserini.2cr.atomic', 'pyserini.2cr.beir', 'pyserini.2cr.bright', 'pyserini.2cr.ciral', 'pyserini.2cr.dse', 'pyserini.2cr.m_beir', 'pyserini.2cr.miracl', 'pyserini.2cr.mmeb', 'pyserini.2cr.mrtydi', 'pyserini.2cr.msmarco', 'pyserini.2cr.odqa', 'pyserini.eval.evaluate_dpr_retrieval', 'pyserini.eval.evaluate_qa_overlap_retrieval', 'pyserini.multithreading', 'pyserini.server.mcp.pyserini_bridge', 'pyserini.tokenize_json_collection']
+IMPORT_MODULES = ['pyserini', 'pyserini.2cr.atomic', 'pyserini.2cr.beir', 'pyserini.2cr.ciral', 'pyserini.2cr.miracl', 'pyserini.2cr.mrtydi', 'pyserini.2cr.msmarco', 'pyserini.2cr.odqa', 'pyserini.eval.evaluate_dpr_retrieval', 'pyserini.eval.evaluate_qa_overlap_retrieval', 'pyserini.multithreading', 'pyserini.server.mcp.pyserini_bridge', 'pyserini.tokenize_json_collection']
 IMPORT_CHECK = r"(?<![\w.])(?:pyserini)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 PYSERINI_HELP = [
-    "# pyserini - مكتبة pyserini — مكتبة pyserini للغة APL",
+    "# pyserini - مكتبة pyserini — مكتبة pyserini للغة APL للغة APL",
 ]
 
 _PYSERINI_TOKEN = re.compile(
