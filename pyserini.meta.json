@@ -4,19 +4,15 @@
  "roots": [
   "pyserini"
  ],
- "title": "مكتبة pyserini — مكتبة pyserini للغة APL",
+ "title": "مكتبة pyserini — مكتبة pyserini للغة APL للغة APL",
  "funcs": 47,
  "consts": 17,
  "mods": [
   "pyserini",
   "pyserini.2cr.atomic",
   "pyserini.2cr.beir",
-  "pyserini.2cr.bright",
   "pyserini.2cr.ciral",
-  "pyserini.2cr.dse",
-  "pyserini.2cr.m_beir",
   "pyserini.2cr.miracl",
-  "pyserini.2cr.mmeb",
   "pyserini.2cr.mrtydi",
   "pyserini.2cr.msmarco",
   "pyserini.2cr.odqa",
@@ -36,13 +32,6 @@
   "pyserini.2cr.atomic.format_eval_command",
   "pyserini.2cr.atomic.list_conditions",
   "pyserini.2cr.atomic.list_models",
-  "pyserini.2cr.bright.read_file",
-  "pyserini.2cr.bright.generate_report",
-  "pyserini.2cr.bright.run_conditions",
-  "pyserini.2cr.bright.format_run_command",
-  "pyserini.2cr.bright.format_eval_command",
-  "pyserini.2cr.bright.list_datasets",
-  "pyserini.2cr.bright.list_conditions",
   "pyserini.2cr.beir.read_file",
   "pyserini.2cr.beir.generate_report",
   "pyserini.2cr.beir.run_conditions",
@@ -50,12 +39,6 @@
   "pyserini.2cr.beir.format_eval_command",
   "pyserini.2cr.beir.list_datasets",
   "pyserini.2cr.beir.list_conditions",
-  "pyserini.2cr.dse.read_file",
-  "pyserini.2cr.dse.generate_report",
-  "pyserini.2cr.dse.run_conditions",
-  "pyserini.2cr.dse.format_run_command",
-  "pyserini.2cr.dse.list_datasets",
-  "pyserini.2cr.dse.list_conditions",
   "pyserini.2cr.ciral.read_file",
   "pyserini.2cr.ciral.print_results",
   "pyserini.2cr.ciral.generate_table_rows",
@@ -65,13 +48,6 @@
   "pyserini.2cr.ciral.format_eval_command",
   "pyserini.2cr.ciral.list_conditions",
   "pyserini.2cr.ciral.extract_topic_fn_from_cmd",
-  "pyserini.2cr.m_beir.read_file",
-  "pyserini.2cr.m_beir.print_results_by_metric_position",
-  "pyserini.2cr.m_beir.generate_report",
-  "pyserini.2cr.m_beir.run_conditions",
-  "pyserini.2cr.m_beir.format_run_command",
-  "pyserini.2cr.m_beir.format_eval_command",
-  "pyserini.2cr.m_beir.list_conditions",
   "pyserini.2cr.mrtydi.read_file",
   "pyserini.2cr.mrtydi.print_results",
   "pyserini.2cr.mrtydi.generate_table_rows",
@@ -89,15 +65,6 @@
   "pyserini.2cr.msmarco.format_command",
   "pyserini.2cr.msmarco.format_eval_command",
   "pyserini.2cr.msmarco.list_conditions",
-  "pyserini.2cr.mmeb.read_file",
-  "pyserini.2cr.mmeb.print_results_by_metric_position",
-  "pyserini.2cr.mmeb.print_command_block",
-  "pyserini.2cr.mmeb.get_split",
-  "pyserini.2cr.mmeb.generate_report",
-  "pyserini.2cr.mmeb.run_conditions",
-  "pyserini.2cr.mmeb.format_run_command",
-  "pyserini.2cr.mmeb.format_eval_command",
-  "pyserini.2cr.mmeb.list_conditions",
   "pyserini.2cr.miracl.read_file",
   "pyserini.2cr.miracl.print_results",
   "pyserini.2cr.miracl.generate_table_rows",
@@ -125,6 +92,9 @@
   "pyserini.2cr.odqa.TQA_TOPICS"
  ],
  "dropped_unresolved": [],
+ "names_preserved": 64,
+ "names_added": 0,
+ "names_published_name_taken": [],
  "func_items": {
   "بيسيريني_توكينيز_جسون_كوليكتيون_اكتب_إلى_ملف": "pyserini.tokenize_json_collection.write_to_file",
   "بيسيريني_توكينيز_جسون_كوليكتيون_مين": "pyserini.tokenize_json_collection.main",
@@ -192,5 +162,24 @@
   "بيسيريني_يفال_يفالوات_قا_وفيرلاب_ريتريفال_ديرنام": "pyserini.eval.evaluate_qa_overlap_retrieval.DIRNAME",
   "بيسيريني_يفال_يفالوات_قا_وفيرلاب_ريتريفال_سيمبل_توكينيزير_ALPHA_NUM": "pyserini.eval.evaluate_qa_overlap_retrieval.SimpleTokenizer.ALPHA_NUM",
   "بيسيريني_يفال_يفالوات_قا_وفيرلاب_ريتريفال_سيمبل_توكينيزير_NON_WS": "pyserini.eval.evaluate_qa_overlap_retrieval.SimpleTokenizer.NON_WS"
- }
+ },
+ "environment": {
+  "python": "3.10.12",
+  "packages": {
+   "pyserini": {
+    "distributions": {
+     "pyserini": "1.2.0"
+    },
+    "paths": 64
+   }
+  }
+ },
+ "path_delta_by_root": {
+  "pyserini": {
+   "added": 0,
+   "removed": 0
+  }
+ },
+ "words_before": 64,
+ "words_after": 64
 }
