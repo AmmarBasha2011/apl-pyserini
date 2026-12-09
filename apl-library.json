@@ -1,20 +1,20 @@
 {
-  "name": "pyserini",
-  "package": "pyserini",
-  "version": "1.0.0",
-  "title": "مكتبة pyserini — مكتبة pyserini للغة APL للغة APL",
-  "description": "مكتبة pyserini للغة APL. كلمات عربية للغة APL تلف حزمة pyserini.",
-  "entry": "pyserini_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyserini"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyserini"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyserini"
+ "name": "pyserini",
+ "package": "pyserini",
+ "version": "1.0.0",
+ "title": "مكتبة pyserini للغة APL",
+ "description": "مكتبة pyserini للغة APL. كلمات عربية للغة APL تلف حزمة pyserini.",
+ "entry": "pyserini_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyserini"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyserini"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyserini"
 }
