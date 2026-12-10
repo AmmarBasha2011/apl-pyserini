@@ -3,7 +3,7 @@
  "package": "pyserini",
  "version": "1.0.0",
  "title": "مكتبة pyserini للغة APL",
- "description": "مكتبة pyserini للغة APL. كلمات عربية للغة APL تلف حزمة pyserini.",
+ "description": "بحث معلوماتي قابل للتكرار بأسماء عربية: الفهرسة والتمثيلات الكثيفة.",
  "entry": "pyserini_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
